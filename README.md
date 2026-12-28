@@ -6,6 +6,8 @@
 
 ![](./images/vscp-espnow-topology.png)
 
+**Documentation:** [docs](docs/)
+
 # VSCP over Espressif esp-now protocol
 
 - [Overview](#Overview)
